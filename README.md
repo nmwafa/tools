@@ -30,6 +30,8 @@
 - ### [JS Unpacker](https://matthewfl.com/unPacker.html)
 - ### [OSINT & Recon](https://reconshield.in/scanner)
 - ### [Open Source Intelligence Suite](https://maxintel.org/)
+- ### [UserSearch — username, email and phone research](https://usersearch.com/)
+  Searches public sources and integrated premium data in one platform. Some username searches need no account; full access requires an account and premium data is paid.
 - ### [SSL Server Test](https://www.ssllabs.com/ssltest/)
 - ### [HackerSec - Security Research Tools](https://hackersec.id/tools/)
 - ### [Coder’s Toolbox](https://coderstoolbox.net)
